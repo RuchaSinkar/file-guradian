@@ -1,0 +1,20 @@
+
+{
+    "folders": {
+        "monitor": "test_folder",
+        "organized": "organized",
+        "backups": "backups"
+    },
+    "monitoring": {
+        "check_interval": 30
+    },
+    "file_handling": {
+        "stability_timeout": 15,
+        "hash_retries": 3
+    },
+    "backup": {
+        "retention_days": 30,
+        "max_storage_mb": 500
+
+    }
+}
